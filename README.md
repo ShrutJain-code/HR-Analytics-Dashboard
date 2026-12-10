@@ -1,6 +1,5 @@
-# HR-Analytics-Dashboard
-An interactive HR Analytics Dashboard built using Power BI to analyze employee data, track workforce metrics, understand employee attrition, and gain insights into employee performance and demographics.
 # 📊 HR Analytics Dashboard | Power BI
+An interactive HR Analytics Dashboard built using Power BI to analyze employee data, track workforce metrics, understand employee attrition, and gain insights into employee performance and demographics.
 
 ## 📌 Project Overview
 This project focuses on analyzing HR data using Microsoft Power BI to understand employee demographics, workforce distribution, job satisfaction, and employee attrition.
